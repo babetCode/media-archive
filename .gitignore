@@ -17,3 +17,6 @@
 
 # pixi environment (pixi.toml and pixi.lock should be committed)
 .pixi/
+
+# Python cache from the yt-dlp plugin
+__pycache__/
