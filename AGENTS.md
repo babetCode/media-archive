@@ -1,0 +1,1 @@
+Do not ever git add, stash, commit, or push. If there is ever the need to run a modifying git command, let me know and I'll run it personally.

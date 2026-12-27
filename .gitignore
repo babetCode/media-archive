@@ -1,0 +1,19 @@
+# Video files
+*.mkv
+*.mp4
+*.webm
+*.m4v
+*.mov
+*.avi
+*.flv
+*.ts
+*.3gp
+
+# yt-dlp leftovers from interrupted downloads
+*.part
+*.part-Frag*
+*.ytdl
+*.m4a
+
+# pixi environment (pixi.toml and pixi.lock should be committed)
+.pixi/

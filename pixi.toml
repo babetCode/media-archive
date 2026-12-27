@@ -1,0 +1,14 @@
+[workspace]
+name = "media-archive"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.13.*"
+ffmpeg = "*"
+deno = "*"
+
+[pypi-dependencies]
+# Nightlies are published to PyPI as .dev0 pre-releases. The .dev0 in this
+# bound is what opts in to them. `make sync` updates to the newest one.
+yt-dlp = { version = ">=2026.12.22.232701.dev0", extras = ["default"] }
